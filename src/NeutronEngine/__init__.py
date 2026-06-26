@@ -7,6 +7,7 @@ from .VisionNeutron.SenderNeutron import SenderNeutron
 from .VisionNeutron.SniffNeutron import SniffNeutron
 from .VisionNeutron.ArperNeutron import ArperNeutron
 from .VisionNeutron.FiltersNeutron import FiltersNeutron
+from .VisionNeutron.ScannerPortsNeutron import ScannerPortsNeutron
 
 from .RemoteNeutron.ServerNeutron import SSHServer
 from .RemoteNeutron.ClientNeutron import ssh_command
@@ -17,6 +18,6 @@ from .IPAddressNeutron.PublicAddressNeutron import PublicAddressNeutron
 from .IPAddressNeutron.MetaPublicAddressNeutron import MetaPublicAddressNeutron
 
 __all__ = ['TCPClient', 'TCPServer', 'UDPServer', 'UDPClient',
-           'SenderNeutron', 'SniffNeutron', 'ArperNeutron', 'FiltersNeutron',
+           'SenderNeutron', 'SniffNeutron', 'ArperNeutron', 'FiltersNeutron', 'ScannerPortsNeutron',
            'SSHServer', 'ssh_command', 'ssh_shell',
            'LocalAddressNeutron', 'PublicAddressNeutron', 'MetaPublicAddressNeutron']
